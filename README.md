@@ -1,62 +1,96 @@
-# LibFlow-Pro 📚
+# 📚 Library Management System
 
-> A production-ready Library Management System featuring a robust React frontend and Tailwind CSS styling. Engineered for scalability, featuring real-time availability tracking and an intuitive dashboard.
+A simple and efficient Library Management System built using Java. This console-based application allows librarians to manage books, members, book issuing, and return operations through an interactive menu-driven interface.
 
-## 🌟 Key Features
+## 🚀 Features
 
-- **Robust React Frontend**: A modern, single-page application (SPA) architecture for a seamless and responsive user experience.
-- **Tailwind CSS Styling**: Beautiful, utility-first CSS styling ensuring a sleek and accessible interface across all devices.
-- **Intuitive Dashboard**: A comprehensive control panel for library admins to monitor statistics, manage users, and oversee the book catalog.
-- **Real-Time Availability**: Live tracking of book inventory, instantly updating issue and return statuses to prevent conflicts.
-- **Engineered for Scalability**: Built with a highly scalable architecture to support growing collections and an increasing member base without performance bottlenecks.
-- **Core Java Engine**: Reliable, fast backend processing ensuring data integrity during transactions (Issue/Return).
-
-## 🚀 Getting Started
-
-### Prerequisites
-- Node.js (v16 or higher)
-- npm or yarn
-- Java Development Kit (JDK 11 or higher)
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/rishu072/LibFlow-Pro.git
-   cd LibFlow-Pro
-   ```
-
-2. **Frontend Setup (React + Tailwind):**
-   *(Currently in active development - placeholder for frontend install commands)*
-   ```bash
-   # cd frontend
-   # npm install
-   # npm start
-   ```
-
-3. **Backend / Core Engine Setup (Java):**
-   Compile and run the core management system:
-   ```bash
-   javac LibraryManagementSystem.java
-   java LibraryManagementSystem
-   ```
+* Add new books to the library
+* Register library members
+* Issue books to members
+* Return issued books
+* View all available books
+* View registered members
+* Input validation for user choices
+* Object-Oriented Programming (OOP) implementation
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** React.js, Tailwind CSS
-- **Backend / Core Logic:** Java
-- **Architecture:** Component-based UI, scalable backend services
+* Java
+* ArrayList Collection Framework
+* OOP Concepts (Classes, Objects, Encapsulation)
 
-## 🤝 Contributing
+## 📂 Project Structure
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+```
+LibraryManagementSystem.java
 
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+├── Book Class
+├── Member Class
+├── Library Class
+└── Main Application
+```
 
-## 📝 License
+## ⚙️ How to Run
 
-Distributed under the MIT License. See `LICENSE` for more information.
+### Prerequisites
+
+* JDK 8 or higher
+* Any Java IDE (VS Code, IntelliJ IDEA, Eclipse)
+
+### Compile
+
+```bash
+javac LibraryManagementSystem.java
+```
+
+### Run
+
+```bash
+java LibraryManagementSystem
+```
+
+## 📸 Functionalities
+
+### Book Management
+
+* Add Book
+* View Books
+
+### Member Management
+
+* Add Member
+* View Members
+
+### Transaction Management
+
+* Issue Book
+* Return Book
+
+## 🎯 Concepts Used
+
+* Classes and Objects
+* Constructors
+* Encapsulation
+* Method Overriding
+* Collections (ArrayList)
+* User Input Handling
+* Menu-Driven Programming
+
+## 🔮 Future Enhancements
+<img width="395" height="276" alt="Screenshot 2026-06-13 134235" src="https://github.com/user-attachments/assets/8ebfec85-8f8a-4b09-bf16-7297dae1fdf7" />
+
+
+* Search Books
+* Delete Books
+* Fine Calculation System
+* File Handling for Data Persistence
+* Database Integration (MySQL)
+* GUI using Java Swing/JavaFX
+* Web Version using Spring Boot + React
+
+## 👨‍💻 Author
+
+Rishu Rajan
+
+GitHub: https://github.com/rishu072
+
