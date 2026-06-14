@@ -1,96 +1,90 @@
-# 📚 Library Management System
+# 📚 LibFlow-Pro
 
-A simple and efficient Library Management System built using Java. This console-based application allows librarians to manage books, members, book issuing, and return operations through an interactive menu-driven interface.
+A console-based **Library Management System** built with Java. Manage books, members, and transactions through a simple interactive menu.
 
-## 🚀 Features
+---
 
-* Add new books to the library
-* Register library members
-* Issue books to members
-* Return issued books
-* View all available books
-* View registered members
-* Input validation for user choices
-* Object-Oriented Programming (OOP) implementation
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| 📖 Add Book | Register new books with ID, title, and author |
+| 👤 Add Member | Register library members |
+| 📤 Issue Book | Lend a book to a member |
+| 📥 Return Book | Accept a returned book |
+| 📋 List Books | View all books and their availability |
+| 👥 List Members | View all registered members |
+
+---
 
 ## 🛠️ Tech Stack
 
-* Java
-* ArrayList Collection Framework
-* OOP Concepts (Classes, Objects, Encapsulation)
+- **Language:** Java
+- **Concepts:** OOP (Classes, Encapsulation, Constructors)
+- **Data Structure:** `ArrayList`
+- **Interface:** Console / Menu-driven
+
+---
 
 ## 📂 Project Structure
 
 ```
-LibraryManagementSystem.java
-
-├── Book Class
-├── Member Class
-├── Library Class
-└── Main Application
+LibFlow-Pro/
+└── LibraryManagementSystem.java
+    ├── Book          → Stores book details & issue status
+    ├── Member        → Stores member info
+    ├── Library       → Core logic (add, issue, return, list)
+    └── main()        → Entry point with menu loop
 ```
 
-## ⚙️ How to Run
+---
+
+## ⚙️ Getting Started
 
 ### Prerequisites
-
-* JDK 8 or higher
-* Any Java IDE (VS Code, IntelliJ IDEA, Eclipse)
+- Java JDK 8 or higher
 
 ### Compile
-
 ```bash
 javac LibraryManagementSystem.java
 ```
 
 ### Run
-
 ```bash
 java LibraryManagementSystem
 ```
 
-## 📸 Functionalities
+---
 
-### Book Management
+## 🖥️ Menu Preview
 
-* Add Book
-* View Books
+```
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Add Member
+3. Issue Book
+4. Return Book
+5. List Books
+6. List Members
+7. Exit
+Enter your choice:
+```
 
-### Member Management
+---
 
-* Add Member
-* View Members
+## 🔮 Planned Enhancements
 
-### Transaction Management
+- [ ] Search books by title or author
+- [ ] Delete books / remove members
+- [ ] Fine calculation for late returns
+- [ ] File-based data persistence
+- [ ] MySQL database integration
+- [ ] GUI with Java Swing or JavaFX
+- [ ] Web version with Spring Boot + React
 
-* Issue Book
-* Return Book
-
-## 🎯 Concepts Used
-
-* Classes and Objects
-* Constructors
-* Encapsulation
-* Method Overriding
-* Collections (ArrayList)
-* User Input Handling
-* Menu-Driven Programming
-
-## 🔮 Future Enhancements
-<img width="395" height="276" alt="Screenshot 2026-06-13 134235" src="https://github.com/user-attachments/assets/8ebfec85-8f8a-4b09-bf16-7297dae1fdf7" />
-
-
-* Search Books
-* Delete Books
-* Fine Calculation System
-* File Handling for Data Persistence
-* Database Integration (MySQL)
-* GUI using Java Swing/JavaFX
-* Web Version using Spring Boot + React
+---
 
 ## 👨‍💻 Author
 
-Rishu Rajan
-
-GitHub: https://github.com/rishu072
-
+**Rishu Rajan**  
+GitHub: [@rishu072](https://github.com/rishu072)
